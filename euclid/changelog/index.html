@@ -36,9 +36,15 @@
     <section class="rel next" id="next">
       <h3>Coming next <span>in the dev build · not in a stable release yet</span></h3>
       <ul>
+        <li><b>Answer your agents from the bar.</b> <kbd>↵</kbd> on an agent that needs you lists the choices on its screen, one key each: <code>1. Yes</code>, <code>2. Yes, and don't ask again</code>, or Yes / No. The one you picked last time it asked is marked. <i>Type a reply…</i> sends anything else.</li>
+        <li><b>Answer All.</b> Several agents waiting? One list with every agent's choices, so you can answer three in a row. The badge click opens it.</li>
+        <li><b>See what it wants.</b> An agent that needs you shows its question and how long it has waited: <code>needs you (12 min) · Edit app.ts?</code>. The longest wait comes first. The notification says what it asks, too.</li>
+        <li><b>A nudge, if you want one.</b> <code>[plugin.herdr] nudge = 10</code> sends one more notification when an agent is still waiting after 10 minutes.</li>
+        <li><b>See what it's working on.</b> A working agent shows its task, then its folder: <code>working · Fix login bug · ~/code/api</code>.</li>
         <li><b>Agents land in herdr.</b> While herdr is running, <kbd>⇧⌘A</kbd> and resuming a session open a herdr tab named after what you handed off, so the badge tells you when that agent needs you too.</li>
         <li><b>Euclid from your terminal.</b> <code>euclid-bar --theme --next</code> tours the themes on the open panel. <code>euclid-bar --tool search_clipboard query=kubectl</code> searches what Euclid knows, like your agents can. Tab completion for zsh, bash and fish: <code>euclid-bar --completions zsh</code>.</li>
       </ul>
+      <p class="fine">How to set it up: <a href="https://github.com/stellalie/euclid-bar/blob/main/docs/herdr.md">your coding agents in the bar</a></p>
     </section>
 
     <section class="rel" id="v1.6.0">
