@@ -422,3 +422,19 @@ body.home { font-size: 16px; line-height: 1.6; }
 }
 .home nav.top { padding: 0; display: block; }
 .home #numbers { text-align: left; padding-top: 0; }
+
+/* Home, launch refresh (2026-12-12): agents media, FAQ, closing call to action. */
+.two.media { align-items: center; }
+.two.media video.clip { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 20%; display: block; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.faq { max-width: 860px; margin-top: 36px; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--faint); }
+.faq details[open] summary::after { content: "−"; }
+.faq p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
+.faq a { color: var(--accent); }
+.home section.final { text-align: center; border-bottom: 0; }
+.final .cta { justify-content: center; }
+.final .sub { margin-left: auto; margin-right: auto; }
+@media (max-width: 760px) { .two.media { grid-template-columns: minmax(0, 1fr); } }

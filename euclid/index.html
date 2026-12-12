@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Euclid: the shortest path from thought to command</title>
-<meta name="description" content="A native macOS launcher for developers. Every action is a shell command in a TOML file. Searches 10,000 items in 1.4 ms, offline, with no AI lock-in. Private and local. Free for personal use, forever.">
-<meta property="og:title" content="Euclid: the shortest path from thought to command">
-<meta property="og:description" content="A native macOS launcher where every action is a shell command. 10,000 items searched in 1.4 ms, offline, free for personal use.">
+<title>Euclid: the Mac launcher that isn't bloated</title>
+<meta name="description" content="A fast, native macOS launcher for developers: apps, files, clipboard, history, projects and your coding agents in one bar. About 60 MB, one TOML folder you keep in git, runs your Raycast scripts. Free for personal use, forever.">
+<meta property="og:title" content="Euclid: the Mac launcher that isn't bloated">
+<meta property="og:description" content="Native Swift, about 60 MB, one config folder. Answer your coding agents from the bar. Free for personal use, forever.">
 <meta property="og:image" content="https://lgtm.ninja/euclid/poster.jpg">
 <meta property="og:url" content="https://lgtm.ninja/euclid/">
 <link rel="canonical" href="https://lgtm.ninja/euclid/">
@@ -18,7 +18,8 @@
 <nav class="top"><div class="wrap">
   <a class="brand" href="./"><img src="icon.png" alt=""><span>Euclid</span></a>
   <div class="links">
-    <a href="#product">Product</a>
+    <a href="#features">Features</a>
+    <a href="#agents">Agents</a>
     <a href="#security">Security</a>
     <a href="docs/">Docs</a>
     <a href="plugins/">Plugins</a>
@@ -31,54 +32,118 @@
 </div></nav>
 
 <header class="c-hero"><div class="wrap">
-  <p class="label"><i>●</i> macOS 14+ · Apple Silicon and Intel · signed and notarized</p>
-  <h1>The shortest path from thought to command.</h1>
-  <p class="lead">A native macOS launcher for developers and their teams. Press <kbd>⌥Space</kbd>, type, hit <kbd>↵</kbd>.
-    Instant search across your Mac and your tools. No cloud, no account, no subscription.</p>
+  <p class="label"><i>●</i> Euclid for macOS · the shortest path from thought to command</p>
+  <h1>The Mac launcher that isn't bloated.</h1>
+  <p class="lead">Apps, files, clipboard, browser history, projects and your coding agents, one <kbd>⌥Space</kbd> away.
+    Native Swift, about 60&nbsp;MB, set up in one plain-text folder you keep in git. Free for personal use, forever.</p>
   <div class="cta">
     <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
-    <a class="btn" href="#security">Security overview</a>
+    <a class="btn" href="#pricing">Buy for work · US$59 once</a>
   </div>
+  <ul class="promises">
+    <li>No account</li><li>No subscription</li><li>No Electron</li><li>Runs your Raycast scripts</li><li>IT-friendly</li>
+  </ul>
   <div class="install">
-    <p class="fine">Free for personal use, forever. Or with Homebrew:</p>
+    <p class="fine"><span data-ver>macOS 14+</span> · Apple Silicon and Intel · signed and notarized. Or with Homebrew:</p>
     <pre class="prompt"><button class="copy" type="button">Copy</button>brew tap stellalie/euclid https://github.com/stellalie/euclid-bar-releases
 brew install --cask stellalie/euclid/euclid</pre>
   </div>
   <div class="frame">
     <video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline
-           aria-label="Euclid finding an app by its initials, searching clipboard, history, projects, notes and files at once, previewing, filtering with tab, answering developer queries, sending a question to an AI agent, plugins, script views with typed arguments, changing settings through an AI chat, and themes"></video>
+           aria-label="Euclid finding an app by its initials, searching clipboard, history, projects, notes and files at once, previewing, filtering with tab, answering developer queries, answering coding agents, plugins and themes"></video>
   </div>
 </div></header>
 
 <div class="wrap" id="numbers">
   <div class="metrics">
-    <div><b>1.4 ms</b><span>search, 10,000 items, worst case</span></div>
+    <div><b>1.5 ms</b><span>search, 10,000 items, worst case</span></div>
     <div><b>30 ms</b><span>to show the panel, median</span></div>
     <div><b>60 MB</b><span>memory at idle, 0% CPU</span></div>
     <div><b>0</b><span>accounts, trackers or cloud syncs</span></div>
   </div>
-  <p class="metrics-note">Release build on a GitHub Actions macOS runner.
+  <p class="metrics-note">Release build of v1.7.0 on a GitHub Actions macOS runner, 12 December 2026.
     <a href="https://github.com/stellalie/euclid-bar-releases/blob/main/PERF.md">How we measure</a>.
-    The footer in the app shows the same timing on every search.</p>
+    The footer in the app shows the timing of every search, so you can check it on your own Mac.</p>
 </div>
 
 <section id="product"><div class="wrap" id="why">
-  <p class="label">01 · Product</p>
-  <h2>Fast for one person. Consistent for a team.</h2>
-  <p class="sub">Native Swift, configured in a single file, extended with scripts your team already knows how to write.</p>
+  <p class="label">01 · Who it's for</p>
+  <h2>Built for people who'd rather type than click.</h2>
+  <p class="sub">Three kinds of people get the most out of it. You're probably at least one.</p>
   <div class="cols">
-    <div><span class="tagc">search</span><h3>One list for everything</h3><p>Apps, files, projects, clipboard, browser history and notes, ranked as you type. The footer says how long it took.</p></div>
-    <div><span class="tagc">native</span><h3>No Electron, no web views</h3><p>Native Swift with no JavaScript runtime. It opens in 30 ms and sits at 60 MB.</p></div>
-    <div><span class="tagc">ai</span><h3>Your agent, your model, your key</h3><p>Hand a question to Claude Code, Codex or a local model through Ollama. Your agents can search Euclid back over <a href="docs/#connect-agents">MCP</a>. No Euclid AI plan, and none of it is required.</p></div>
-    <div><span class="tagc">config.toml</span><h3>Settings you can review</h3><p>Every action is one shell line in one plain text file. Keep it in git; it reloads on save.</p></div>
-    <div><span class="tagc">plugins/</span><h3>Your tools, inside</h3><p>GitHub, Jira, Bitbucket, Linear and Slack. A plugin is a short script in any language, easy to audit.</p></div>
-    <div><span class="tagc">team</span><h3>One shared setup</h3><p><code>include</code> a team file and point at a team plugin repo. Everyone keeps their own settings on top.</p></div>
+    <div><span class="tagc">~/terminal</span><h3>You live in a terminal</h3><p>Every action is one shell line in <code>config.toml</code>. Paste an epoch, JSON, a JWT or a colour and get the answer inline. Open a repo, or run its <code>make</code>, <code>npm</code> or <code>cargo</code> task, without leaving the keyboard.</p></div>
+    <div><span class="tagc">agents</span><h3>You run coding agents</h3><p>See which Claude Code, Codex or pi agent is waiting on you, and answer it from the bar. Resume a Claude session by its title. Hand any PR, clip or file to an agent with <kbd>⇧⌘A</kbd>.</p></div>
+    <div><span class="tagc">work mac</span><h3>Your work Mac is locked down</h3><p>No account, no cloud, nothing leaves the Mac. Signed and notarized, settings your IT team can read, a licence check that works offline, and a <a href="it/">one-page note for IT</a>.</p></div>
+  </div>
+</div></section>
+
+<section id="agents"><div class="wrap">
+  <p class="label">02 · Your agents, in the bar</p>
+  <h2>Stop alt-tabbing to check on Claude.</h2>
+  <p class="sub">With the <code>herdr</code> plugin, every agent you run in <a href="https://herdr.dev">herdr</a> shows up live, the one waiting on you longest first.</p>
+  <div class="two media">
+    <video class="clip" src="clips/live-herdr.mp4" poster="clips/live-herdr.jpg" autoplay muted loop playsinline preload="none"
+           aria-label="herdr agents in the Euclid panel, the one that needs you first"></video>
+    <ul class="plain">
+      <li><b>See what it's asking.</b> <code>needs you (12 min) · Edit app.ts?</code> right in the row, and a badge on the bar: <code>1 needs you · 2 working</code>.</li>
+      <li><b>Answer without switching.</b> <kbd>↵</kbd> shows its own choices, one key each, or type a reply. <i>Answer All</i> when several wait.</li>
+      <li><b>Quiet when you need it.</b> Mute one agent for 30 minutes, or set quiet hours. Or a nudge if you forget one.</li>
+      <li><b>Pick up where you left off.</b> <code>claude-sessions</code> finds any Claude Code session by title and resumes it.</li>
+      <li><b>Your agents can search Euclid too.</b> Over <a href="docs/#connect-agents">MCP</a>: your clipboard, notes and history, read-only, only what you share.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <p class="label">03 · Everything it does</p>
+  <h2>All of it, on one screen.</h2>
+  <p class="sub">Every feature is in the free version. Plugins cost nothing until you add one. <a href="docs/">Full docs →</a></p>
+  <div class="features">
+    <div class="fgroup"><h3>search</h3><ul>
+      <li><b>One list:</b> apps, files, projects, clipboard (text, images, files), browser history and Obsidian notes</li>
+      <li><b>Initials work:</b> <code>vsc</code> is Visual Studio Code. Matched letters in bold, no reshuffling</li>
+      <li><b>Filters:</b> <kbd>⇥</kbd> narrows to one source; <code>clip⇥</code> jumps straight there</li>
+      <li><b>Preview</b> as you arrow through: full clips, images, Quick Look, a project's README</li>
+      <li><b>Learns what you mean,</b> plus aliases and favorites you pin</li>
+    </ul></div>
+    <div class="fgroup"><h3>answers as you type</h3><ul>
+      <li><b>Maths and units:</b> <code>1.5 gb in mb</code>, <code>72 f in c</code></li>
+      <li><b>Epoch ⇄ date,</b> pretty or minified <b>JSON</b>, decoded <b>JWTs</b></li>
+      <li><b>Base64, URL encoding, colours</b> with a swatch, a fresh <b>UUID</b></li>
+      <li><b>No match?</b> Your actions appear, so a question is one <kbd>↵</kbd> from your agent</li>
+    </ul></div>
+    <div class="fgroup"><h3>keyboard</h3><ul>
+      <li><b>Snippets</b> with <code>{date}</code>, <code>{clipboard}</code>, <code>{uuid}</code> placeholders</li>
+      <li><b>Text expansion</b> in any app <em>opt-in</em></li>
+      <li><b>A hotkey for anything:</b> an app, project, action or snippet</li>
+      <li><b><kbd>⌘K</kbd> actions</b> on every result, <kbd>⌘/</kbd> lists every key from your config</li>
+      <li><b><code>euclid-bar --pick</code>:</b> dmenu for the Mac</li>
+    </ul></div>
+    <div class="fgroup"><h3>agents and ai</h3><ul>
+      <li><b>herdr:</b> your agents live, answer them from the bar</li>
+      <li><b>claude-sessions:</b> resume any Claude Code session</li>
+      <li><b>handoff:</b> <kbd>⇧⌘A</kbd> sends any result to <code>claude</code>, <code>codex</code> or <code>gemini</code></li>
+      <li><b>ai:</b> ask, fix writing, translate, explain. Apple's on-device model by default, or your own CLI</li>
+      <li><b>MCP server</b> so your agents can search what Euclid knows</li>
+    </ul></div>
+    <div class="fgroup"><h3>config and teams</h3><ul>
+      <li><b>One folder:</b> <code>~/.config/euclid</code>, applies on save, keep it in git</li>
+      <li><b>Change settings in plain words</b> with any AI chat or your agent</li>
+      <li><b>Team setup:</b> <code>include</code> a shared file and a plugin repo</li>
+      <li><b>CLI:</b> <code>--check-config</code> for CI, <code>--theme</code>, shell completion</li>
+    </ul></div>
+    <div class="fgroup"><h3>look and feel</h3><ul>
+      <li><b>Liquid Glass</b> on macOS 26, a panel that grows with its results</li>
+      <li><b>Themes:</b> Dracula, Nord, Tokyo Night, Catppuccin, Gruvbox, Solarized and a dozen originals, or your own</li>
+      <li><b>Your accent colour,</b> comfortable or compact density</li>
+      <li><b>No animation</b> on anything you do from the keyboard</li>
+    </ul></div>
   </div>
 </div></section>
 
 <section id="security"><div class="wrap sec">
   <div>
-    <p class="label">02 · Security</p>
+    <p class="label">04 · Security</p>
     <h2>Ready for your IT review.</h2>
     <p class="sub">The questions a security team asks, answered up front. Nothing leaves your Mac unless you add a plugin that needs it.</p>
     <div class="links">
@@ -99,7 +164,7 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="folder"><div class="wrap">
-    <p class="label">03 · Your setup</p>
+    <p class="label">05 · Your setup</p>
     <h2>Your whole setup is one folder. Put it in git.</h2>
     <p class="sub">Everything you configure lives in <code>~/.config/euclid</code>. Commit it with your dotfiles, and a new Mac is one <code>git clone</code> away.</p>
     <div class="two">
@@ -121,7 +186,7 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="agent"><div class="wrap">
-    <p class="label">04 · Build with your agent</p>
+    <p class="label">06 · Build with your agent</p>
     <h2>Describe a plugin. Your agent builds it.</h2>
     <p class="sub">Say what you want in plain words. Paste the prompt into Claude Code, Codex or any agent with a shell.
       It reads the guide, writes the plugin, tests it with <code>--try-plugin</code>, and it shows up in the bar on save.</p>
@@ -145,7 +210,7 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="plugins"><div class="wrap">
-    <p class="label">05 · Plugins</p>
+    <p class="label">07 · Plugins</p>
     <h2>Plugins are just scripts</h2>
     <p class="sub">A folder with a <code>plugin.toml</code> and a script in any language that prints one JSON object per line.
       No SDK, no build step, no store. Save it and it's in the bar.</p>
@@ -167,16 +232,16 @@ click = 'ghostty-run tab npx -y ccusage@latest daily'</pre>
         <li><b>Let your AI write one.</b> The format ships as <code>AGENTS.md</code>: ask Claude Code or Codex, check it with <code>--try-plugin</code>.</li>
       </ul>
     </div>
-    <p class="fine" style="margin-top:22px">Ready to add, one command each:</p>
+    <p class="fine" style="margin-top:22px">21 ready to add, one command each:</p>
     <div class="chips">
-      <code>github</code><code>linear</code><code>slack</code><code>tokens</code><code>currency</code><code>define</code><code>contacts</code><code>shortcuts</code><code>raycast</code><code>emoji</code><code>volume</code>
+      <code>github</code><code>bitbucket</code><code>jira</code><code>linear</code><code>slack</code><code>herdr</code><code>claude-sessions</code><code>handoff</code><code>ai</code><code>tokens</code><code>docker</code><code>kill-process</code><code>raycast</code><code>emoji</code><code>volume</code><code>currency</code><code>define</code><code>contacts</code><code>shortcuts</code><code>cleanlinks</code><code>reveal</code>
     </div>
     <pre class="oneline">euclid-bar --plugin add github</pre>
     <p class="fine"><a href="plugins/">Browse plugins and starter prompts →</a> · <a href="plugins/#actions">or paste a one-line action</a></p>
 </div></section>
 
 <section id="recipes"><div class="wrap">
-    <p class="label">06 · Actions</p>
+    <p class="label">08 · Actions</p>
     <h2>Actions: one line each</h2>
     <p class="sub">Your query arrives as <code>$1</code>, passed as an argument, never pasted into the command.</p>
     <pre><span class="k">[[action]]</span>                                   <span class="c"># ⌘1 and ⌘↵</span>
@@ -202,8 +267,23 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
     <p class="fine"><a href="plugins/#actions">Browse all actions →</a></p>
 </div></section>
 
+<section id="compare"><div class="wrap">
+  <p class="label">09 · Compared</p>
+  <h2>Less platform. More launcher.</h2>
+  <p class="sub">Raycast is a big platform. If you want a fast bar that does what you tell it, Euclid is lighter, simpler and cheaper.</p>
+  <div class="compare">
+    <div class="row head"><span></span><span>Euclid</span><span>Raycast</span></div>
+    <div class="row"><span>At work</span><span><b>US$59 per seat, once</b></span><span>US$144 per member, every year (Teams Pro)</span></div>
+    <div class="row"><span>Account</span><span><b>None, ever</b></span><span>Needed for AI, sync and teams</span></div>
+    <div class="row"><span>Settings</span><span><b>One TOML folder you keep in git</b></span><span>A settings window and cloud sync</span></div>
+    <div class="row"><span>Extensions</span><span><b>A script in any language. Your Raycast script commands run as they are</b></span><span>TypeScript and React, from its store</span></div>
+    <div class="row"><span>AI</span><span><b>Yours: Claude Code, Codex, Ollama or Apple's on-device model</b></span><span>Raycast AI, with credits by plan</span></div>
+  </div>
+  <p class="fine">Raycast prices from <a href="https://manual.raycast.com/billing">its billing page</a>, December 2026.</p>
+</div></section>
+
 <section id="pricing"><div class="wrap">
-  <p class="label">07 · Pricing</p>
+  <p class="label">10 · Pricing</p>
   <h2>Free for you. Pay once at work.</h2>
   <p class="sub">Every feature in both plans. No subscription, ever.</p>
   <div class="plans">
@@ -220,6 +300,23 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
       <a class="btn primary" href="#buy" data-price="business">Buy for your team</a></div>
   </div>
   <p class="fine">Raycast Teams Pro is US$144 per member every year. Euclid Business is US$59 per seat, once.</p>
+  <div class="faq">
+    <details><summary>Is Personal really free?</summary><p>Yes. Every feature and every plugin, on all your Macs, forever. No trial, no reminder, no account.</p></details>
+    <details><summary>When do I need Business?</summary><p>When you use Euclid for work at a company or organisation: one seat per person. Seats move to someone else when people leave. The licence is checked offline.</p></details>
+    <details><summary>What happens after 2 years of updates?</summary><p>The version you have keeps working. Updates after that are optional.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Within 30 days, no questions asked. <a href="refunds/">Refund policy</a>. Paddle is our reseller and handles invoices and sales tax.</p></details>
+    <details><summary>My Mac is managed by IT. What do I send them?</summary><p><a href="it/">This page</a>: what Euclid reads, every network call, and how to deploy it.</p></details>
+  </div>
+
+</div></section>
+
+<section id="get" class="final"><div class="wrap">
+  <h2>Press ⌥Space. See for yourself.</h2>
+  <p class="sub">Two minutes to install. Free for personal use, forever.</p>
+  <div class="cta">
+    <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
+    <a class="btn" href="docs/#start">Get started guide</a>
+  </div>
 </div></section>
 
 <footer class="bottom"><div class="wrap">
@@ -277,6 +374,7 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
     .then((r) => (r.ok ? r.json() : null))
     .then((rel) => {
       const dmg = rel && rel.assets.find((a) => a.name.endsWith('.dmg'));
+      if (rel && rel.tag_name) for (const v of document.querySelectorAll('[data-ver]')) v.textContent = rel.tag_name + ' · macOS 14+';
       if (dmg) for (const a of document.querySelectorAll('a[data-dmg]')) a.href = dmg.browser_download_url;
     })
     .catch(() => {});

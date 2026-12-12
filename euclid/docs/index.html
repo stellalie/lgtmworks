@@ -6,7 +6,7 @@
 <title>Euclid docs</title>
 <meta name="description" content="Euclid docs: every feature, every config.toml key and every command-line option.">
 <meta property="og:title" content="Euclid: the shortest path from thought to command">
-<meta property="og:description" content="A native macOS launcher where every action is a shell command. 10,000 items searched in 1.4 ms, offline, free for personal use.">
+<meta property="og:description" content="A native macOS launcher where every action is a shell command. 10,000 items searched in 1.5 ms, offline, free for personal use.">
 <meta property="og:image" content="https://lgtm.ninja/euclid/poster.jpg">
 <meta property="og:url" content="https://lgtm.ninja/euclid/">
 <link rel="canonical" href="https://lgtm.ninja/euclid/docs/">
@@ -19,7 +19,7 @@
     <a href="../" style="display:flex;align-items:center;gap:10px;text-decoration:none"><img src="../icon.png" alt=""><span>Euclid</span></a>
     <a class="maker" href="https://lgtm.ninja/">by lgtm ninja</a>
     <div class="links">
-      <a href="../#why">Why</a>
+      <a href="../#features">Features</a>
       <a href="./">Docs</a>
       <a href="../plugins/">Plugins</a>
       <a href="../#pricing">Pricing</a>
@@ -104,6 +104,11 @@
         <tr><th>raycast <em class="tag-plugin">plugin</em></th><td>Your Raycast script commands, unchanged: each is a row, <code>rc &lt;name&gt; &lt;args&gt;</code> runs one. Modes silent, compact, fullOutput and inline; typed arguments; confirmation</td></tr>
         <tr><th>emoji <em class="tag-plugin">plugin</em></th><td>Every emoji in a grid you filter as you type; <code>emoji heart</code> answers inline. <kbd>↵</kbd> pastes</td></tr>
         <tr><th>volume <em class="tag-plugin">plugin</em></th><td>Volume Up, Down and Mute rows, <code>vol 40</code>, and Set Volume with a dropdown</td></tr>
+        <tr><th>kill-process <em class="tag-plugin">plugin</em></th><td>Your processes, busiest first, refreshing live. <kbd>↵</kbd> quits one, <kbd>↵</kbd> again force-quits; <code>kill chrome</code> finds one</td></tr>
+        <tr><th>docker <em class="tag-plugin">plugin</em></th><td>Your containers, live: logs (live too), a shell, open its port, start, stop, restart</td></tr>
+        <tr><th>herdr <em class="tag-plugin">plugin</em></th><td>Your <a href="https://herdr.dev">herdr</a> coding agents, live, the one waiting on you longest first, with what it asks. <kbd>↵</kbd> answers it with its own choices or a typed reply; <i>Answer All</i> when several wait. A badge (<code>1 needs you · 2 working</code>), notifications, an optional nudge, Mute for 30 minutes and quiet hours (<code>quiet = "22-8"</code>).</td></tr>
+        <tr><th>claude-sessions <em class="tag-plugin">plugin</em></th><td>Your recent Claude Code sessions by title, folder and age; <kbd>↵</kbd> resumes one in its herdr pane if it's running there, else in a new tab</td></tr>
+        <tr><th>handoff <em class="tag-plugin">plugin</em></th><td><kbd>⇧⌘A</kbd> on any result (a PR, an issue, a clip, a file, a project) opens your <code>claude</code>, <code>codex</code> or <code>gemini</code> CLI in a new Ghostty or herdr tab, already told what it is</td></tr>
         <tr><th>Write your own</th><td>A <code>plugin.toml</code> plus a script in any language that prints JSON lines: sources, answers, badges and actions. Hot-reloads on save</td></tr>
         <tr><th>Screens from scripts</th><td>A script prints <code>{"view":"grid"}</code>, <code>list</code> or <code>detail</code> and then its rows: a grid of emoji or images, a filterable list, or a page of text. Icons can be SF Symbols, emoji or image files</td></tr>
         <tr><th>Typed arguments</th><td>A row can ask for up to 3 fields (text, password, dropdown) in the search bar before it runs, in Raycast's <code>@raycast.argument</code> format</td></tr>
@@ -175,6 +180,9 @@ args    = ["--mcp"]</pre>
         <tr><th>Your shell and env</th><td>Actions run as a login shell; add variables in <code>[env]</code></td></tr>
         <tr><th>Your editor</th><td>Edit Config… opens the editor you set, by app or command</td></tr>
         <tr><th>Tokens stay out of the file</th><td>Integrations read secrets with your own command: Keychain, 1Password CLI</td></tr>
+        <tr><th><code>--theme</code></th><td><code>euclid-bar --theme</code> lists themes; <code>--theme dracula</code>, <code>--next</code> or <code>--prev</code> switches, touching only <code>[appearance] theme</code></td></tr>
+        <tr><th><code>--tool</code></th><td>Every agent tool from a shell: <code>euclid-bar --tool euclid_shortcuts</code>. The MCP server and the CLI share one tool list</td></tr>
+        <tr><th>Shell completion</th><td><code>euclid-bar --completions zsh</code> (or <code>bash</code>, <code>fish</code>): flags, tools, your themes and plugins</td></tr>
     </table>
   </section>
 
@@ -223,6 +231,7 @@ args    = ["--mcp"]</pre>
     <table>
         <tr><th>Auto-update</th><td>Signed and notarized updates, installed in the background. A menu toggle turns it off</td></tr>
         <tr><th>Dev channel</th><td><code>channel = "dev"</code> gets a build of every change</td></tr>
+        <tr><th>What's New</th><td>Type <code>what's new</code> for the <a href="../changelog/">changelog</a>. After an update, the footer says so for a few opens</td></tr>
         <tr><th>Pay once</th><td>Free for personal use, forever. Business licence for work use. No subscription, ever</td></tr>
     </table>
   </section>

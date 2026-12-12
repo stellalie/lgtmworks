@@ -33,14 +33,18 @@
 
   <section id="products">
     <p class="label">Products</p>
-    <a class="product" href="/euclid/">
-      <img src="euclid.png" alt="">
+    <div class="product">
+      <a href="/euclid/"><img src="euclid.png" alt=""></a>
       <div class="body">
-        <h2>Euclid</h2>
-        <p>The shortest path from thought to command.</p>
+        <h2><a href="/euclid/">Euclid</a></h2>
+        <p>The Mac launcher that isn't bloated. Apps, files, clipboard and your coding agents, one keystroke away.</p>
+        <p class="price mono">Personal: free forever · Business: US$59 per seat, once</p>
       </div>
-      <p class="meta mono">macOS<br>Shipped</p>
-    </a>
+      <div class="buy">
+        <a class="dl" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download</a>
+        <a class="more" href="/euclid/">Learn more →</a>
+      </div>
+    </div>
     <div class="product pending">
       <span class="ghost"></span>
       <div class="body">
@@ -74,5 +78,12 @@
 
 </div>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "153c6065866e4bef9595b3c0df2fc248"}'></script>
+<script>
+  // Download fetches the DMG itself; falls back to the release page.
+  fetch('https://api.github.com/repos/stellalie/euclid-bar-releases/releases/latest')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((rel) => { const d = rel && rel.assets.find((a) => a.name.endsWith('.dmg')); if (d) for (const a of document.querySelectorAll('a[data-dmg]')) a.href = d.browser_download_url; })
+    .catch(() => {});
+</script>
 </body>
 </html>

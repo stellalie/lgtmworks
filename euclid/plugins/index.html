@@ -15,7 +15,7 @@
     <a href="../" style="display:flex;align-items:center;gap:10px;text-decoration:none"><img src="../icon.png" alt=""><span>Euclid</span></a>
     <a class="maker" href="https://lgtm.ninja/">by lgtm ninja</a>
     <div class="links">
-      <a href="../#why">Why</a>
+      <a href="../#features">Features</a>
       <a href="../docs/">Docs</a>
       <a href="./">Plugins</a>
       <a href="../#pricing">Pricing</a>
@@ -495,6 +495,58 @@ case $level in
   *) if [ &quot;$muted&quot; = true ]; then echo &#x27;{&quot;notice&quot;:&quot;🔇 Muted&quot;}&#x27;; else echo &quot;{\&quot;notice\&quot;:\&quot;🔊 Volume $level%\&quot;}&quot;; fi ;;
 esac</pre>
         </details>
+      </article>
+      <article class="recipe">
+        <video class="clip" src="../clips/live-herdr.mp4" poster="../clips/live-herdr.jpg" muted loop playsinline preload="none" aria-label="herdr agents in the Euclid panel, the one that needs you first"></video>
+        <header><h3>herdr agents</h3><span class="cat">Source + badge</span></header>
+        <p>Your <a href="https://herdr.dev">herdr</a> coding agents, live: the one waiting on you longest first, with what it asks or what it's working on. <kbd>↵</kbd> answers it with its own choices, one key each, or a typed reply. A badge, notifications, Mute for 30 minutes and quiet hours.</p>
+        <p class="example">The badge reads <code>1 needs you · 2 working</code>; click it to answer.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add herdr</pre>
+      </article>
+      <article class="recipe">
+        <video class="clip" src="../clips/claude-sessions.mp4" poster="../clips/claude-sessions.jpg" muted loop playsinline preload="none" aria-label="Typing login finds Claude Code sessions in Euclid"></video>
+        <header><h3>Claude sessions</h3><span class="cat">Source</span></header>
+        <p>Your recent Claude Code sessions by title, folder and age. <kbd>↵</kbd> resumes one where you left it: its herdr pane if it's running there, else a new tab.</p>
+        <p class="example">Type <code>login</code> → the session where you fixed the login bug.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add claude-sessions</pre>
+      </article>
+      <article class="recipe">
+        <header><h3>Hand off to an agent</h3><span class="cat">Mod</span></header>
+        <p><kbd>⇧⌘A</kbd> on any result (a PR, an issue, a clip, a file, a project) opens your <code>claude</code>, <code>codex</code> or <code>gemini</code> CLI in a new tab, already told what it is.</p>
+        <p class="example"><kbd>⇧⌘A</kbd> on a PR → Claude starts in a new tab, already told which PR.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add handoff</pre>
+      </article>
+      <article class="recipe">
+        <header><h3>AI, your own</h3><span class="cat">Mod + answer</span></header>
+        <p><code>ai &lt;question&gt;</code> answers in the bar. On a clip, <kbd>⇧⌘F</kbd> fixes the writing and pastes it back, <kbd>⇧⌘T</kbd> translates, <kbd>⇧⌘E</kbd> explains. Apple's on-device model by default (free, private, macOS 26), or the <code>claude</code>, <code>codex</code> or <code>gemini</code> CLI you're logged into, or <code>ollama</code>.</p>
+        <p class="example">Type <code>ai regex for an email</code> → the answer, right in the bar.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add ai</pre>
+      </article>
+      <article class="recipe">
+        <header><h3>Docker</h3><span class="cat">Source</span></header>
+        <p>Your containers, live: logs (live too), a shell, open its port, start, stop, restart.</p>
+        <p class="example"><kbd>⌘K</kbd> on a container → Logs, Shell, Open Port, Restart.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add docker</pre>
+      </article>
+      <article class="recipe">
+        <header><h3>Kill Process</h3><span class="cat">Source</span></header>
+        <p>Your processes, busiest first, refreshing while you look. <kbd>↵</kbd> quits one, <kbd>↵</kbd> again force-quits.</p>
+        <p class="example">Type <code>kill chrome</code> → every Chrome process.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add kill-process</pre>
+      </article>
+      <article class="recipe">
+        <video class="clip" src="../clips/bitbucket.mp4" poster="../clips/bitbucket.jpg" muted loop playsinline preload="none" aria-label="Bitbucket pull requests in Euclid"></video>
+        <header><h3>Bitbucket</h3><span class="cat">Source</span></header>
+        <p>Your open PRs, PRs waiting on your review, and your repos. Cloud and Data Center.</p>
+        <p class="example">Type part of a PR title → <kbd>↵</kbd> opens it.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add bitbucket</pre>
+      </article>
+      <article class="recipe">
+        <video class="clip" src="../clips/jira.mp4" poster="../clips/jira.jpg" muted loop playsinline preload="none" aria-label="Jira issues in Euclid"></video>
+        <header><h3>Jira</h3><span class="cat">Source + answer</span></header>
+        <p>Issues assigned to you and ones you viewed lately. Type <code>ABC-123</code> to open any issue; <kbd>⇧⌘C</kbd> copies a branch name.</p>
+        <p class="example">Type <code>ABC-123</code> → open it in Jira.</p>
+        <pre><button class="copy" type="button">Copy</button>euclid-bar --plugin add jira</pre>
       </article>
     </div>
     <p class="fine"><code>euclid-bar</code> is <code>/Applications/Euclid.app/Contents/MacOS/euclid-bar</code>. To type it
