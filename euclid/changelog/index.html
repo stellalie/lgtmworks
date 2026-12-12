@@ -29,9 +29,21 @@
     <div class="devbuild" id="dev">
       <div class="num">dev channel · every merge to main</div>
       <p><b id="dev-name">Latest dev build</b> <span id="dev-meta"></span></p>
-      <p class="fine">Signed and notarized, a few hours fresher than stable. Opt in with
-        <code>[updates] channel = "dev"</code>. <a id="dev-link" href="https://github.com/stellalie/euclid-bar-releases/releases/tag/dev">Download</a></p>
+      <p class="fine">Signed and notarized, a few hours fresher than stable. Join: type <code>beta</code> in the bar,
+        or <code>euclid-bar --beta on</code>. <a id="dev-link" href="https://github.com/stellalie/euclid-bar-releases/releases/tag/dev">Download</a></p>
     </div>
+
+    <section class="rel" id="next">
+      <h3>Next <span>in the beta now · type <code>beta</code> to join</span></h3>
+      <ul>
+        <li><b>Your Rex agents in the bar.</b> Using <a href="../rex/">Rex</a>? <code>euclid-bar --plugin add rex</code> lists every agent from the status it reports, the ones waiting on you first: <code>needs you · asks permission · Run npm test?</code>. <kbd>↵</kbd> jumps to its block; the badge says <code>1 needs you · 2 working</code>.</li>
+        <li><b>Euclid notices your tools.</b> Rex, herdr or Docker on your Mac without its plugin? The footer says <code>You use Rex · type rex</code>, and <kbd>↵</kbd> on <i>Add the Rex Plugin</i> sets it up. Each offer goes away once it's done.</li>
+        <li><b>Your coding agent knows Euclid.</b> Type <code>teach</code> (or run <code>euclid-bar --skill setup</code>) and Claude Code or Codex can change your hotkey, theme or plugins when you ask, from the shell, no MCP needed.</li>
+        <li><b>Join the beta from the bar.</b> <i>Join the Euclid Beta</i> gets every change as it lands, about daily. Leave any time; you keep your build until the next release passes it.</li>
+        <li><b>A sound per agent.</b> <code>[plugin.herdr] sound = "claude=Glass, codex=Ping, *=Pop"</code>: know who's asking without looking.</li>
+        <li><b>The plugin format, on one page.</b> <a href="https://github.com/stellalie/euclid-bar/blob/main/docs/plugin-protocol.md">The Euclid plugin protocol</a>: plain text or JSON from a script in any language.</li>
+      </ul>
+    </section>
 
     <section class="rel" id="v1.7.0">
       <h3>1.7.0 <span>12 Dec 2026</span></h3>

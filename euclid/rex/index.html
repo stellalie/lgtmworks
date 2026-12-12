@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rex agents in your menu bar · Euclid</title>
+<meta name="description" content="Using Rex for your coding agents? Euclid shows every agent in your Mac's search bar, the one waiting on you first. One keystroke jumps to it.">
+<link rel="canonical" href="https://lgtm.ninja/euclid/rex/">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="../" style="display:flex;align-items:center;gap:10px;text-decoration:none"><img src="../icon.png" alt=""><span>Euclid</span></a>
+    <a class="maker" href="https://lgtm.ninja/">by lgtm ninja</a>
+    <div class="links">
+      <a href="../#why">Why</a>
+      <a href="../docs/">Docs</a>
+      <a href="../plugins/">Plugins</a>
+      <a href="../changelog/">Changelog</a>
+    </div>
+  </nav>
+
+  <article class="legal changelog">
+    <h2>Five agents in Rex. Which one needs you?</h2>
+    <p class="sub">Euclid answers from your menu bar, wherever you are. It reads the status each agent reports to
+      <a href="https://www.superlogical.com/rex">Rex</a>, so it never guesses from screen text.</p>
+
+    <section class="rel">
+      <h3>What you get</h3>
+      <ul>
+        <li><b>The one waiting on you, first.</b> Press <kbd>⌥Space</kbd>: agents that need you top the bar with what they ask, <code>needs you · asks permission · Run npm test?</code>, then failed, done and working ones.</li>
+        <li><b>One key to get there.</b> <kbd>↵</kbd> focuses that agent's block in Rex and brings Rex to the front.</li>
+        <li><b>A badge that counts for you.</b> <code>1 needs you · 2 working</code> sits on the bar; click it to jump to the agent waiting longest. It hides when nothing runs.</li>
+        <li><b>Find any agent by name.</b> Type <code>api</code> and the agent in the block labelled <i>api</i> is the first result.</li>
+        <li><b>Plain shells stay out.</b> Only blocks whose program reports a status (Claude Code, Codex and anything that speaks OSC 7501) are listed.</li>
+      </ul>
+    </section>
+
+    <section class="rel">
+      <h3>Set it up in a minute</h3>
+      <ul>
+        <li><b>1. Get Euclid</b>: <code>brew install --cask stellalie/euclid/euclid</code>, or the <a href="https://github.com/stellalie/euclid-bar-releases/releases/latest">download</a>.</li>
+        <li><b>2. Join the beta</b>, where the Rex plugin is today: type <code>beta</code> in the bar, <kbd>↵</kbd>.</li>
+        <li><b>3. Add the plugin.</b> Euclid notices Rex and offers it (<code>You use Rex · type rex</code>), or run <code>euclid-bar --plugin add rex</code>. It needs <code>jq</code> (<code>brew install jq</code>).</li>
+      </ul>
+      <p class="fine">It's a short shell script you can read in <code>~/.config/euclid/plugins/rex/</code>. Rex is new; if your agents don't show,
+        <a href="../feedback/">tell us</a> what <code>rex block ls -A --json</code> prints and we'll match it.</p>
+    </section>
+
+    <section class="rel">
+      <h3>Also in Euclid</h3>
+      <ul>
+        <li><b>Hand anything to an agent.</b> With the <code>handoff</code> mod, <kbd>⇧⌘A</kbd> on any result (a PR, a file, a clip) starts Claude Code or Codex already told what it is.</li>
+        <li><b>Your agent can change Euclid.</b> Type <code>teach</code>, then ask Claude Code to "open Euclid with ⌥Space" or "add my open PRs to Euclid".</li>
+        <li><b>Using herdr?</b> The <code>herdr</code> plugin does all this and more: answer agents from the bar, mute, quiet hours. <a href="https://github.com/stellalie/euclid-bar/blob/main/docs/herdr.md">How-to</a>.</li>
+      </ul>
+      <a class="dl" href="../">Get Euclid</a>
+    </section>
+  </article>
+</div>
+<!-- Cloudflare Web Analytics: cookie-free page views -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "153c6065866e4bef9595b3c0df2fc248"}'></script>
+</body>
+</html>
