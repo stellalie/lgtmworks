@@ -12,8 +12,26 @@
 <link rel="canonical" href="https://lgtm.ninja/euclid/">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
 <body class="home">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-term" viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="3"/><path d="M12 9V5M9 14h.01M15 14h.01"/><circle cx="12" cy="4" r="1"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s7.5-3.5 7.5-9.5V5.5L12 3 4.5 5.5v6C4.5 17.5 12 21 12 21z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-keys" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M7.5 14h9"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5z"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="16" cy="10" r="1.2"/><path d="M12 21a2.5 2.5 0 0 1 0-5h2a3 3 0 0 0 3-3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></symbol>
+  </defs>
+</svg>
 
 <nav class="top"><div class="wrap">
   <a class="brand" href="./"><img src="icon.png" alt=""><span>Euclid</span></a>
@@ -27,76 +45,84 @@
     <a href="#pricing">Pricing</a>
   </div>
   <div class="right">
-    <a class="btn" href="mailto:hello@lgtm.ninja">Contact</a>
+    <a class="btn ghost" href="mailto:hello@lgtm.ninja">Contact</a>
     <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download</a>
   </div>
 </div></nav>
 
-<header class="c-hero"><div class="wrap">
-  <p class="label"><i>●</i> The launcher IT can approve · set up by your AI</p>
-  <h1>The Mac launcher that isn't bloated.</h1>
-  <p class="lead">Apps, files, clipboard, browser history, projects and your coding agents, one <kbd>⌥Space</kbd> away.
-    Native Swift, about 60&nbsp;MB, set up in one plain-text folder you keep in git. Free for personal use, forever.</p>
-  <div class="cta">
-    <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
-    <a class="btn" href="#pricing">Buy for work · US$59 once</a>
-  </div>
-  <div class="hero-cards">
-    <a class="hcard" href="#security"><span class="tagc">for your work mac</span><b>The launcher IT can approve.</b>
-      <span>Local only, no account, sends nothing unless you opt in. Signed and notarized, with settings IT can read. <u>See what IT checks →</u></span></a>
-    <a class="hcard" href="#ai-setup"><span class="tagc">set up by your ai</span><b>Tell your AI. It sets Euclid up.</b>
-      <span>Claude, ChatGPT or Codex reads our docs, asks what you use, and writes your config and plugins. <u>Copy the prompt →</u></span></a>
-  </div>
-  <ul class="promises">
-    <li>No account</li><li>No subscription</li><li>No Electron</li><li>Runs your Raycast scripts</li><li>IT-friendly</li>
-  </ul>
-  <div class="install">
-    <p class="fine"><span data-ver>macOS 14+</span> · Apple Silicon and Intel · signed and notarized. Or with Homebrew:</p>
-    <pre class="prompt"><button class="copy" type="button">Copy</button>brew tap stellalie/euclid https://github.com/stellalie/euclid-bar-releases
+<header class="hero2">
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="wrap">
+    <a class="pill" href="#security"><span class="dot"></span>The launcher IT can approve · set up by your AI<svg><use href="#i-arrow"/></svg></a>
+    <h1>The Mac launcher<br> <span class="grad">that isn't bloated.</span></h1>
+    <p class="lead">Apps, files, clipboard, browser history, projects and your coding agents, one <kbd>⌥Space</kbd> away.
+      Native Swift, about 60&nbsp;MB, set up in one plain-text folder you keep in git. Free for personal use, forever.</p>
+    <div class="cta">
+      <a class="btn primary big" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for macOS</a>
+      <a class="btn big" href="#pricing">Buy for work · US$59 once</a>
+    </div>
+    <ul class="promises">
+      <li><svg><use href="#i-check"/></svg>No account</li><li><svg><use href="#i-check"/></svg>No subscription</li><li><svg><use href="#i-check"/></svg>No Electron</li><li><svg><use href="#i-check"/></svg>Runs your Raycast scripts</li><li><svg><use href="#i-check"/></svg>IT-friendly</li>
+    </ul>
+    <div class="stage reveal">
+      <div class="window">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline
+               aria-label="Euclid finding an app by its initials, searching clipboard, history, projects, notes and files at once, previewing, filtering with tab, answering developer queries, answering coding agents, plugins and themes"></video>
+      </div>
+    </div>
+    <div class="install">
+      <p class="fine"><span data-ver>macOS 14+</span> · Apple Silicon and Intel · signed and notarized. Or with Homebrew:</p>
+      <pre class="prompt"><button class="copy" type="button">Copy</button>brew tap stellalie/euclid https://github.com/stellalie/euclid-bar-releases
 brew install --cask stellalie/euclid/euclid</pre>
+    </div>
   </div>
-  <div class="frame">
-    <video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline
-           aria-label="Euclid finding an app by its initials, searching clipboard, history, projects, notes and files at once, previewing, filtering with tab, answering developer queries, answering coding agents, plugins and themes"></video>
-  </div>
-</div></header>
+</header>
 
 <div class="wrap" id="numbers">
-  <div class="metrics">
-    <div><b>1.5 ms</b><span>search, 10,000 items, worst case</span></div>
-    <div><b>30 ms</b><span>to show the panel, median</span></div>
-    <div><b>60 MB</b><span>memory at idle, 0% CPU</span></div>
+  <div class="metrics reveal">
+    <div><b>1.5<small>ms</small></b><span>search, 10,000 items, worst case</span></div>
+    <div><b>30<small>ms</small></b><span>to show the panel, median</span></div>
+    <div><b>60<small>MB</small></b><span>memory at idle, 0% CPU</span></div>
     <div><b>0</b><span>accounts, trackers or cloud syncs</span></div>
   </div>
   <p class="metrics-note">Release build of v1.7.0 on a GitHub Actions macOS runner, 12 December 2026.
     <a href="https://github.com/stellalie/euclid-bar-releases/blob/main/PERF.md">How we measure</a>.
     The footer in the app shows the timing of every search, so you can check it on your own Mac.</p>
+  <div class="hero-cards reveal">
+    <a class="hcard it" href="#security"><span class="ico"><svg><use href="#i-shield"/></svg></span><span class="tagc">For your work Mac</span><b>The launcher IT can approve.</b>
+      <span>Local only, no account, sends nothing unless you opt in. Signed and notarized, with settings IT can read.</span><u>See what IT checks <svg><use href="#i-arrow"/></svg></u></a>
+    <a class="hcard ai" href="#ai-setup"><span class="ico"><svg><use href="#i-spark"/></svg></span><span class="tagc">Set up by your AI</span><b>Tell your AI. It sets Euclid up.</b>
+      <span>Claude, ChatGPT or Codex reads our docs, asks what you use, and writes your config and plugins.</span><u>Copy the prompt <svg><use href="#i-arrow"/></svg></u></a>
+  </div>
 </div>
 
 <section id="product"><div class="wrap" id="why">
-  <p class="label">01 · Who it's for</p>
-  <h2>Built for people who'd rather type than click.</h2>
-  <p class="sub">Three kinds of people get the most out of it. You're probably at least one.</p>
-  <div class="cols">
-    <div><span class="tagc">~/terminal</span><h3>You live in a terminal</h3><p>Every action is one shell line in <code>config.toml</code>. Paste an epoch, JSON, a JWT or a colour and get the answer inline. Open a repo, or run its <code>make</code>, <code>npm</code> or <code>cargo</code> task, without leaving the keyboard.</p></div>
-    <div><span class="tagc">agents</span><h3>You run coding agents</h3><p>See which Claude Code, Codex or pi agent is waiting on you, and answer it from the bar. Resume a Claude session by its title. Hand any PR, clip or file to an agent with <kbd>⇧⌘A</kbd>.</p></div>
-    <div><span class="tagc">work mac</span><h3>Your work Mac is locked down</h3><p>No account, no cloud, nothing leaves the Mac. Signed and notarized, settings your IT team can read, a licence check that works offline, and a <a href="it/">one-page note for IT</a>.</p></div>
+  <div class="head center reveal">
+    <p class="label">Who it's for</p>
+    <h2>Built for people who'd rather type than click.</h2>
+    <p class="sub">Three kinds of people get the most out of it. You're probably at least one.</p>
+  </div>
+  <div class="cols reveal">
+    <div><span class="ico"><svg><use href="#i-term"/></svg></span><h3>You live in a terminal</h3><p>Every action is one shell line in <code>config.toml</code>. Paste an epoch, JSON, a JWT or a colour and get the answer inline. Open a repo, or run its <code>make</code>, <code>npm</code> or <code>cargo</code> task, without leaving the keyboard.</p></div>
+    <div><span class="ico"><svg><use href="#i-bot"/></svg></span><h3>You run coding agents</h3><p>See which Claude Code, Codex or pi agent is waiting on you, and answer it from the bar. Resume a Claude session by its title. Hand any PR, clip or file to an agent with <kbd>⇧⌘A</kbd>.</p></div>
+    <div><span class="ico"><svg><use href="#i-shield"/></svg></span><h3>Your work Mac is locked down</h3><p>No account, no cloud, nothing leaves the Mac. Signed and notarized, settings your IT team can read, a licence check that works offline, and a <a href="it/">one-page note for IT</a>.</p></div>
   </div>
 </div></section>
 
-<section id="security"><div class="wrap">
-  <div>
-    <p class="label">02 · For your work Mac</p>
+<section id="security"><div class="wrap split">
+  <div class="stick reveal">
+    <p class="label">For your work Mac</p>
     <h2>The launcher IT can approve.</h2>
     <p class="sub">Many companies only allow apps their IT team has reviewed, and launchers with accounts, cloud sync, built-in AI or an extension store are hard to approve. Euclid is built to be easy to review: it runs on your Mac and nothing leaves it unless you add a plugin that needs it.</p>
     <div class="links">
-      <a href="it/"><b>One-page note for your IT team →</b></a>
-      <a href="docs/#network">Every network call, listed →</a>
-      <a href="privacy/">Privacy policy →</a>
-      <a href="mailto:hello@lgtm.ninja?subject=Euclid%20security%20question">Ask a security question →</a>
+      <a href="it/"><b>One-page note for your IT team</b><svg><use href="#i-arrow"/></svg></a>
+      <a href="docs/#network">Every network call, listed<svg><use href="#i-arrow"/></svg></a>
+      <a href="privacy/">Privacy policy<svg><use href="#i-arrow"/></svg></a>
+      <a href="mailto:hello@lgtm.ninja?subject=Euclid%20security%20question">Ask a security question<svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
-  <div class="reasons">
+  <div class="reasons reveal">
     <div class="rh"><span>What IT checks</span><span>What Euclid does</span></div>
     <div><span>Company data leaving the Mac</span><span>Everything is indexed and stored on this Mac. No cloud, no sync, no Euclid servers holding your data.</span></div>
     <div><span>Accounts to manage</span><span>None. Nothing to provision, nothing to offboard, no SSO to set up.</span></div>
@@ -110,26 +136,39 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="ai-setup"><div class="wrap">
-  <p class="label">03 · Set up by your AI</p>
-  <h2>Don't read the docs. Your AI will.</h2>
-  <p class="sub">Paste this into Claude, ChatGPT, Codex or any AI that can open a web page. It reads the docs, asks what you use every day, and writes your setup.</p>
-  <pre class="prompt big-prompt"><button class="copy" type="button">Copy</button>Read https://lgtm.ninja/euclid/docs/ and set up Euclid, my Mac launcher, for me. Ask me which apps, editor, terminal and work tools (GitHub, Jira, Slack…) I use, then write my ~/.config/euclid/config.toml and tell me which plugins to add.</pre>
-  <p class="fine">On a work Mac, use the AI tool your company allows. The docs are public and the setup is a text file you can read before you save it.</p>
-  <div class="cols" style="margin-top:28px">
-    <div><span class="tagc">any ai chat</span><h3>Change Settings with AI</h3><p>Type <code>settings</code> in the bar: Euclid gives you a prompt for any AI chat. It replies with a config to paste in Edit Config…, and Euclid reloads on save.</p></div>
-    <div><span class="tagc">claude code · codex</span><h3>Your agent edits it directly</h3><p>Connect Euclid over <a href="docs/#connect-agents">MCP</a> and ask "open Euclid with ⌥Space" or "add my open PRs". It reads your config, changes it and checks it.</p></div>
-    <div><span class="tagc">plugins</span><h3>Describe a plugin, get one</h3><p>Say what you want in plain words. Your agent reads the one-page plugin guide, writes the script and tests it. <a href="#agent">Try it below ↓</a></p></div>
+  <div class="head center reveal">
+    <p class="label">Set up by your AI</p>
+    <h2>Don't read the docs. <span class="grad">Your AI will.</span></h2>
+    <p class="sub">Paste this into Claude, ChatGPT, Codex or any AI that can open a web page. It reads the docs, asks what you use every day, and writes your setup.</p>
+  </div>
+  <div class="composer reveal">
+    <div class="composer-in">
+      <pre class="prompt big-prompt"><button class="copy" type="button">Copy</button>Read https://lgtm.ninja/euclid/docs/ and set up Euclid, my Mac launcher, for me. Ask me which apps, editor, terminal and work tools (GitHub, Jira, Slack…) I use, then write my ~/.config/euclid/config.toml and tell me which plugins to add.</pre>
+    </div>
+  </div>
+  <p class="fine center">On a work Mac, use the AI tool your company allows. The docs are public and the setup is a text file you can read before you save it.</p>
+  <div class="trio reveal">
+    <div><span class="tagc">Any AI chat</span><h3>Change Settings with AI</h3><p>Type <code>settings</code> in the bar: Euclid gives you a prompt for any AI chat. It replies with a config to paste in Edit Config…, and Euclid reloads on save.</p></div>
+    <div><span class="tagc">Claude Code · Codex</span><h3>Your agent edits it directly</h3><p>Connect Euclid over <a href="docs/#connect-agents">MCP</a> and ask "open Euclid with ⌥Space" or "add my open PRs". It reads your config, changes it and checks it.</p></div>
+    <div><span class="tagc">Plugins</span><h3>Describe a plugin, get one</h3><p>Say what you want in plain words. Your agent reads the one-page plugin guide, writes the script and tests it. <a href="#agent">Try it below ↓</a></p></div>
   </div>
 </div></section>
 
 <section id="agents"><div class="wrap">
-  <p class="label">04 · Your agents, in the bar</p>
-  <h2>Stop alt-tabbing to check on Claude.</h2>
-  <p class="sub">With the <code>herdr</code> plugin, every agent you run in <a href="https://herdr.dev">herdr</a> shows up live, the one waiting on you longest first.</p>
-  <div class="two media">
-    <img class="shot" src="clips/live-herdr-panel.webp" width="1440" height="836" loading="lazy"
-         alt="herdr agents in the Euclid panel: codex needs you, at the top; two claude agents working; badge reads 1 needs you, 2 working">
-    <ul class="plain">
+  <div class="head reveal">
+    <p class="label">Your agents, in the bar</p>
+    <h2>Stop alt-tabbing to check on Claude.</h2>
+    <p class="sub">With the <code>herdr</code> plugin, every agent you run in <a href="https://herdr.dev">herdr</a> shows up live, the one waiting on you longest first.</p>
+  </div>
+  <div class="agents-grid">
+    <div class="wall reveal">
+      <div class="hp" id="herdr" role="img" aria-label="herdr agents in the Euclid panel, updating live: the agent that needs you sits at the top, a badge counts who needs you and who is working">
+        <div class="hp-top"><span class="hp-q">Filter agents…</span><span class="hp-badge" id="hpBadge">1 needs you · 2 working</span><span class="hp-title">Herdr Agents</span></div>
+        <div class="hp-list" id="hpList"></div>
+        <div class="hp-foot"><span><kbd>↵</kbd> Answer</span><span><kbd>→</kbd> Preview</span><span><kbd>esc</kbd> Back</span><span class="hp-stat">5 items · 5.85 ms</span></div>
+      </div>
+    </div>
+    <ul class="plain ticks reveal">
       <li><b>See what it's asking.</b> <code>needs you (12 min) · Edit app.ts?</code> right in the row, and a badge on the bar: <code>1 needs you · 2 working</code>.</li>
       <li><b>Answer without switching.</b> <kbd>↵</kbd> shows its own choices, one key each, or type a reply. <i>Answer All</i> when several wait.</li>
       <li><b>Quiet when you need it.</b> Mute one agent for 30 minutes, or set quiet hours. Or a nudge if you forget one.</li>
@@ -141,44 +180,46 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="features"><div class="wrap">
-  <p class="label">05 · Everything it does</p>
-  <h2>All of it, on one screen.</h2>
-  <p class="sub">Every feature is in the free version. Plugins cost nothing until you add one. <a href="docs/">Full docs →</a></p>
-  <div class="features">
-    <div class="fgroup"><h3>search</h3><ul>
+  <div class="head center reveal">
+    <p class="label">Everything it does</p>
+    <h2>All of it, on one screen.</h2>
+    <p class="sub">Every feature is in the free version. Plugins cost nothing until you add one. <a href="docs/">Full docs →</a></p>
+  </div>
+  <div class="features reveal">
+    <div class="fgroup wide"><h3><svg><use href="#i-search"/></svg>Search</h3><ul>
       <li><b>One list:</b> apps, files, projects, clipboard (text, images, files), browser history and Obsidian notes</li>
       <li><b>Initials work:</b> <code>vsc</code> is Visual Studio Code. Matched letters in bold, no reshuffling</li>
       <li><b>Filters:</b> <kbd>⇥</kbd> narrows to one source; <code>clip⇥</code> jumps straight there</li>
       <li><b>Preview</b> as you arrow through: full clips, images, Quick Look, a project's README</li>
       <li><b>Learns what you mean,</b> plus aliases and favorites you pin</li>
     </ul></div>
-    <div class="fgroup"><h3>answers as you type</h3><ul>
+    <div class="fgroup"><h3><svg><use href="#i-zap"/></svg>Answers as you type</h3><ul>
       <li><b>Maths and units:</b> <code>1.5 gb in mb</code>, <code>72 f in c</code></li>
       <li><b>Epoch ⇄ date,</b> pretty or minified <b>JSON</b>, decoded <b>JWTs</b></li>
       <li><b>Base64, URL encoding, colours</b> with a swatch, a fresh <b>UUID</b></li>
       <li><b>No match?</b> Your actions appear, so a question is one <kbd>↵</kbd> from your agent</li>
     </ul></div>
-    <div class="fgroup"><h3>keyboard</h3><ul>
+    <div class="fgroup"><h3><svg><use href="#i-keys"/></svg>Keyboard</h3><ul>
       <li><b>Snippets</b> with <code>{date}</code>, <code>{clipboard}</code>, <code>{uuid}</code> placeholders</li>
       <li><b>Text expansion</b> in any app <em>opt-in</em></li>
       <li><b>A hotkey for anything:</b> an app, project, action or snippet</li>
       <li><b><kbd>⌘K</kbd> actions</b> on every result, <kbd>⌘/</kbd> lists every key from your config</li>
       <li><b><code>euclid-bar --pick</code>:</b> dmenu for the Mac</li>
     </ul></div>
-    <div class="fgroup"><h3>agents and ai</h3><ul>
+    <div class="fgroup wide"><h3><svg><use href="#i-bot"/></svg>Agents and AI</h3><ul>
       <li><b>herdr:</b> your agents live, answer them from the bar</li>
       <li><b>claude-sessions:</b> resume any Claude Code session</li>
       <li><b>handoff:</b> <kbd>⇧⌘A</kbd> sends any result to <code>claude</code>, <code>codex</code> or <code>gemini</code></li>
       <li><b>ai:</b> ask, fix writing, translate, explain. Apple's on-device model by default, or your own CLI</li>
       <li><b>MCP server</b> so your agents can search what Euclid knows</li>
     </ul></div>
-    <div class="fgroup"><h3>config and teams</h3><ul>
+    <div class="fgroup"><h3><svg><use href="#i-folder"/></svg>Config and teams</h3><ul>
       <li><b>One folder:</b> <code>~/.config/euclid</code>, applies on save, keep it in git</li>
       <li><b>Change settings in plain words</b> with any AI chat or your agent</li>
       <li><b>Team setup:</b> <code>include</code> a shared file and a plugin repo</li>
       <li><b>CLI:</b> <code>--check-config</code> for CI, <code>--theme</code>, shell completion</li>
     </ul></div>
-    <div class="fgroup"><h3>look and feel</h3><ul>
+    <div class="fgroup wide"><h3><svg><use href="#i-brush"/></svg>Look and feel</h3><ul>
       <li><b>Liquid Glass</b> on macOS 26, a panel that grows with its results</li>
       <li><b>Themes:</b> Dracula, Nord, Tokyo Night, Catppuccin, Gruvbox, Solarized and a dozen originals, or your own</li>
       <li><b>Your accent colour,</b> comfortable or compact density</li>
@@ -187,90 +228,96 @@ brew install --cask stellalie/euclid/euclid</pre>
   </div>
 </div></section>
 
-
 <section id="agent"><div class="wrap">
-    <p class="label">06 · Build with your agent</p>
+  <div class="head reveal">
+    <p class="label">Build with your agent</p>
     <h2>Describe a plugin. Your agent builds it.</h2>
     <p class="sub">Say what you want in plain words. Paste the prompt into Claude Code, Codex or any agent with a shell.
       It reads the guide, writes the plugin, tests it with <code>--try-plugin</code>, and it shows up in the bar on save.</p>
-    <div class="builder">
-      <div class="agentdemo" aria-label="Illustration: an agent builds a Vercel plugin" role="img">
-        <div class="bar"><i></i><i></i><i></i><span>your agent</span></div>
-        <div class="screen" id="agentScreen"></div>
-      </div>
-      <div class="ask">
-        <h3>1. Describe what you want</h3>
-        <textarea id="want" rows="3" spellcheck="false">shows my 20 most recent Vercel deployments, with project, state and age, and opens each one</textarea>
-        <h3>2. Copy the prompt into Claude Code, Codex or any agent with a shell</h3>
-        <pre class="prompt" id="promptOut"><button class="copy" type="button">Copy</button></pre>
-        <p class="fine">The prompt points at the <a href="plugins/AGENTS.md">plugin guide</a>, the whole format on one page.
-          Euclid also keeps a copy at <code>~/.config/euclid/plugins/AGENTS.md</code>.
-          Agent without web access? <button type="button" class="linkish" id="copyGuide">Copy the guide</button> and paste it in first.</p>
-      </div>
+  </div>
+  <div class="builder reveal">
+    <div class="agentdemo" aria-label="Illustration: an agent builds a Vercel plugin" role="img">
+      <div class="bar"><i></i><i></i><i></i><span>your agent</span></div>
+      <div class="screen" id="agentScreen"></div>
     </div>
-
-    <p class="fine"><a href="plugins/#vibe">More prompts and how it works →</a></p>
+    <div class="ask">
+      <h3><span class="step">1</span>Describe what you want</h3>
+      <textarea id="want" rows="3" spellcheck="false">shows my 20 most recent Vercel deployments, with project, state and age, and opens each one</textarea>
+      <h3><span class="step">2</span>Copy the prompt into Claude Code, Codex or any agent with a shell</h3>
+      <pre class="prompt" id="promptOut"><button class="copy" type="button">Copy</button></pre>
+      <p class="fine">The prompt points at the <a href="plugins/AGENTS.md">plugin guide</a>, the whole format on one page.
+        Euclid also keeps a copy at <code>~/.config/euclid/plugins/AGENTS.md</code>.
+        Agent without web access? <button type="button" class="linkish" id="copyGuide">Copy the guide</button> and paste it in first.</p>
+    </div>
+  </div>
+  <p class="fine"><a class="more" href="plugins/#vibe">More prompts and how it works <svg><use href="#i-arrow"/></svg></a></p>
 </div></section>
 
 <section id="folder"><div class="wrap">
-    <p class="label">07 · Your setup</p>
+  <div class="head reveal">
+    <p class="label">Your setup</p>
     <h2>Your whole setup is one folder. Put it in git.</h2>
     <p class="sub">Everything you configure lives in <code>~/.config/euclid</code>. Commit it with your dotfiles, and a new Mac is one <code>git clone</code> away.</p>
-    <div class="two">
-      <pre><span class="c">~/.config/euclid/</span>
+  </div>
+  <div class="two reveal">
+    <div class="codewin"><div class="bar"><i></i><i></i><i></i><span>~/.config/euclid</span></div><pre><span class="c">~/.config/euclid/</span>
 ├── config.toml  <span class="c"># actions, snippets, hotkeys</span>
 ├── bin/         <span class="c"># your scripts</span>
 └── plugins/     <span class="c"># one folder each</span>
 
 <span class="k">$</span> cd ~/.config/euclid
 <span class="k">$</span> git init &amp;&amp; git add .
-<span class="k">$</span> git commit -m "my euclid"</pre>
-      <ul class="plain">
-        <li><b>Review it like code.</b> Every change is a diff you can read, revert or share in a PR.</li>
-        <li><b>No secrets in the repo.</b> Tokens stay in the Keychain; plugins and integrations read them with a command.</li>
-        <li><b>No machine junk either.</b> Clipboard, history, indexes and the licence live in <code>~/Library/Application Support/Euclid</code>.</li>
-        <li><b>Share with your team.</b> <code>include</code> a team file and point <code>[plugins] paths</code> at a team repo; your own settings still win.</li>
-      </ul>
-    </div>
+<span class="k">$</span> git commit -m "my euclid"</pre></div>
+    <ul class="plain ticks">
+      <li><b>Review it like code.</b> Every change is a diff you can read, revert or share in a PR.</li>
+      <li><b>No secrets in the repo.</b> Tokens stay in the Keychain; plugins and integrations read them with a command.</li>
+      <li><b>No machine junk either.</b> Clipboard, history, indexes and the licence live in <code>~/Library/Application Support/Euclid</code>.</li>
+      <li><b>Share with your team.</b> <code>include</code> a team file and point <code>[plugins] paths</code> at a team repo; your own settings still win.</li>
+    </ul>
+  </div>
 </div></section>
 
-
 <section id="plugins"><div class="wrap">
-    <p class="label">08 · Plugins</p>
-    <h2>Plugins are just scripts</h2>
+  <div class="head reveal">
+    <p class="label">Plugins</p>
+    <h2>Plugins are just scripts.</h2>
     <p class="sub">A folder with a <code>plugin.toml</code> and a script in any language that prints one JSON object per line.
       No SDK, no build step, no store. Save it and it's in the bar.</p>
-    <div class="two">
-      <pre><span class="c"># ~/.config/euclid/plugins/tokens/plugin.toml</span>
-name = "Claude tokens"
+  </div>
+  <div class="two reveal">
+    <div class="codewin"><div class="bar"><i></i><i></i><i></i><span>plugins/tokens/plugin.toml</span></div><pre>name = "Claude tokens"
 
 <span class="k">[badge]</span>                     <span class="c"># a chip on the search bar</span>
 run   = "./today.sh"        <span class="c"># prints "1.2M tok · $4.10"</span>
 refresh_minutes = 5
-click = 'ghostty-run tab npx -y ccusage@latest daily'</pre>
-      <ul class="plain">
-        <li><b><code>[source]</code></b> adds items to search, refreshed in the background.</li>
-        <li><b><code>[answer]</code></b> replies to what you type, on a prefix or a regex.</li>
-        <li><b><code>[badge]</code></b> puts a live status on the bar.</li>
-        <li><b><code>[[action]]</code></b> adds commands to <code>⌘K</code>.</li>
-        <li><b>Screens are scripts too.</b> Print <code>{"view":"grid"}</code> and rows for a grid of emoji or images, a list, or a page of text. Rows can ask for up to 3 typed arguments first.</li>
-        <li><b>Raycast script commands run as they are</b>, and <code>euclid-bar --pick</code> is dmenu for the Mac: pipe in a list, get the choice back.</li>
-        <li><b>Let your AI write one.</b> The format ships as <code>AGENTS.md</code>: ask Claude Code or Codex, check it with <code>--try-plugin</code>.</li>
-      </ul>
-    </div>
-    <p class="fine" style="margin-top:22px">21 ready to add, one command each:</p>
+click = 'ghostty-run tab npx -y ccusage@latest daily'</pre></div>
+    <ul class="plain ticks">
+      <li><b><code>[source]</code></b> adds items to search, refreshed in the background.</li>
+      <li><b><code>[answer]</code></b> replies to what you type, on a prefix or a regex.</li>
+      <li><b><code>[badge]</code></b> puts a live status on the bar.</li>
+      <li><b><code>[[action]]</code></b> adds commands to <code>⌘K</code>.</li>
+      <li><b>Screens are scripts too.</b> Print <code>{"view":"grid"}</code> and rows for a grid of emoji or images, a list, or a page of text. Rows can ask for up to 3 typed arguments first.</li>
+      <li><b>Raycast script commands run as they are</b>, and <code>euclid-bar --pick</code> is dmenu for the Mac: pipe in a list, get the choice back.</li>
+      <li><b>Let your AI write one.</b> The format ships as <code>AGENTS.md</code>: ask Claude Code or Codex, check it with <code>--try-plugin</code>.</li>
+    </ul>
+  </div>
+  <div class="ready reveal">
+    <p class="fine">21 ready to add, one command each:</p>
     <div class="chips">
       <code>github</code><code>bitbucket</code><code>jira</code><code>linear</code><code>slack</code><code>herdr</code><code>claude-sessions</code><code>handoff</code><code>ai</code><code>tokens</code><code>docker</code><code>kill-process</code><code>raycast</code><code>emoji</code><code>volume</code><code>currency</code><code>define</code><code>contacts</code><code>shortcuts</code><code>cleanlinks</code><code>reveal</code>
     </div>
-    <pre class="oneline">euclid-bar --plugin add github</pre>
-    <p class="fine"><a href="plugins/">Browse plugins and starter prompts →</a> · <a href="plugins/#actions">or paste a one-line action</a></p>
+    <pre class="oneline"><span class="k">$</span> euclid-bar --plugin add github</pre>
+    <p class="fine"><a class="more" href="plugins/">Browse plugins and starter prompts <svg><use href="#i-arrow"/></svg></a> · <a href="plugins/#actions">or paste a one-line action</a></p>
+  </div>
 </div></section>
 
 <section id="recipes"><div class="wrap">
-    <p class="label">09 · Actions</p>
-    <h2>Actions: one line each</h2>
+  <div class="head reveal">
+    <p class="label">Actions</p>
+    <h2>Actions: one line each.</h2>
     <p class="sub">Your query arrives as <code>$1</code>, passed as an argument, never pasted into the command.</p>
-    <pre><span class="k">[[action]]</span>                                   <span class="c"># ⌘1 and ⌘↵</span>
+  </div>
+  <div class="codewin reveal"><div class="bar"><i></i><i></i><i></i><span>config.toml</span></div><pre><span class="k">[[action]]</span>                                   <span class="c"># ⌘1 and ⌘↵</span>
 name = "Ask Claude in a new Ghostty tab"
 run  = 'ghostty-run tab claude "$1"'
 
@@ -289,34 +336,38 @@ run   = 'open "https://github.com/search?type=code&amp;q=$EUCLID_QUERY_URL"'
 
 <span class="k">[[action]]</span>
 name = "Pretty-print JSON to clipboard"
-run  = 'printf %s "$1" | jq . | pbcopy'</pre>
-    <p class="fine"><a href="plugins/#actions">Browse all actions →</a></p>
+run  = 'printf %s "$1" | jq . | pbcopy'</pre></div>
+  <p class="fine"><a class="more" href="plugins/#actions">Browse all actions <svg><use href="#i-arrow"/></svg></a></p>
 </div></section>
 
 <section id="compare"><div class="wrap">
-  <p class="label">10 · Compared</p>
-  <h2>Less platform. More launcher.</h2>
-  <p class="sub">Raycast is a big platform. If you want a fast bar that does what you tell it, Euclid is lighter, simpler and cheaper.</p>
-  <div class="compare">
-    <div class="row head"><span></span><span>Euclid</span><span>Raycast</span></div>
+  <div class="head center reveal">
+    <p class="label">Compared</p>
+    <h2>Less platform. More launcher.</h2>
+    <p class="sub">Raycast is a big platform. If you want a fast bar that does what you tell it, Euclid is lighter, simpler and cheaper.</p>
+  </div>
+  <div class="compare reveal">
+    <div class="row head"><span></span><span><img src="icon.png" alt="">Euclid</span><span>Raycast</span></div>
     <div class="row"><span>At work</span><span><b>US$59 per seat, once</b></span><span>US$144 per member, every year (Teams Pro)</span></div>
     <div class="row"><span>Account</span><span><b>None, ever</b></span><span>Needed for AI, sync and teams</span></div>
     <div class="row"><span>Settings</span><span><b>One TOML folder you keep in git</b></span><span>A settings window and cloud sync</span></div>
     <div class="row"><span>Extensions</span><span><b>A script in any language. Your Raycast script commands run as they are</b></span><span>TypeScript and React, from its store</span></div>
     <div class="row"><span>AI</span><span><b>Yours: Claude Code, Codex, Ollama or Apple's on-device model</b></span><span>Raycast AI, with credits by plan</span></div>
   </div>
-  <p class="fine">Raycast prices from <a href="https://manual.raycast.com/billing">its billing page</a>, December 2026.</p>
+  <p class="fine center">Raycast prices from <a href="https://manual.raycast.com/billing">its billing page</a>, December 2026.</p>
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <p class="label">11 · Pricing</p>
-  <h2>Free for you. Pay once at work.</h2>
-  <p class="sub">Every feature in both plans. No subscription, ever.</p>
-  <div class="plans">
-    <div class="plan"><p class="label">Personal</p><div class="amount">Free</div><div class="per">forever</div>
+  <div class="head center reveal">
+    <p class="label">Pricing</p>
+    <h2>Free for you. Pay once at work.</h2>
+    <p class="sub">Every feature in both plans. No subscription, ever.</p>
+  </div>
+  <div class="plans reveal">
+    <div class="plan"><p class="plabel">Personal</p><div class="amount">Free</div><div class="per">forever</div>
       <ul><li>For you, on all your Macs</li><li>Every feature and integration</li><li>All updates included</li><li>No account, no subscription</li></ul>
       <a class="btn" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download free</a></div>
-    <div class="plan"><p class="label">Business</p><div class="amount">US$59</div><div class="per">per seat · one-time</div>
+    <div class="plan biz"><p class="plabel">Business <span class="badge">For work</span></p><div class="amount">US$59</div><div class="per">per seat · one-time</div>
       <ul><li>Required for use at work</li><li>Invoices and volume pricing</li><li>Licences move between people as your team changes</li><li>2 years of updates included</li></ul>
       <div class="seats"><label for="seats">Seats</label>
         <button type="button" class="btn" data-seat="-1" aria-label="One fewer seat">−</button>
@@ -325,7 +376,7 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
         <span class="total" id="seatTotal" aria-live="polite">US$59</span></div>
       <a class="btn primary" href="#buy" data-price="business">Buy for your team</a></div>
   </div>
-  <p class="fine">Raycast Teams Pro is US$144 per member every year. Euclid Business is US$59 per seat, once.</p>
+  <p class="fine center">Raycast Teams Pro is US$144 per member every year. Euclid Business is US$59 per seat, once.</p>
   <div class="faq">
     <details><summary>Is Personal really free?</summary><p>Yes. Every feature and every plugin, on all your Macs, forever. No trial, no reminder, no account.</p></details>
     <details><summary>When do I need Business?</summary><p>When you use Euclid for work at a company or organisation: one seat per person. Seats move to someone else when people leave. The licence is checked offline.</p></details>
@@ -333,20 +384,19 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
     <details><summary>Can I get a refund?</summary><p>Within 30 days, no questions asked. <a href="refunds/">Refund policy</a>. Paddle is our reseller and handles invoices and sales tax.</p></details>
     <details><summary>My Mac is managed by IT. What do I send them?</summary><p><a href="it/">This page</a>: what Euclid reads, every network call, and how to deploy it.</p></details>
   </div>
-
 </div></section>
 
-<section id="get" class="final"><div class="wrap">
-  <h2>Press ⌥Space. See for yourself.</h2>
+<section id="get" class="final"><div class="aurora" aria-hidden="true"></div><div class="wrap">
+  <h2 class="reveal">Press <kbd class="big">⌥Space</kbd>. See for yourself.</h2>
   <p class="sub">Two minutes to install. Free for personal use, forever.</p>
   <div class="cta">
-    <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
-    <a class="btn" href="docs/#start">Get started guide</a>
+    <a class="btn primary big" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
+    <a class="btn big" href="docs/#start">Get started guide</a>
   </div>
 </div></section>
 
 <footer class="bottom"><div class="wrap">
-  <span class="co">© 2026 <a href="https://lgtm.ninja/">LGTM Ninja</a> · Made in Sydney</span>
+  <span class="co"><img src="icon.png" alt="" width="18" height="18">© 2026 <a href="https://lgtm.ninja/">LGTM Ninja</a> · Made in Sydney</span>
   <a href="docs/">Docs</a>
   <a href="changelog/">Changelog</a>
   <a href="it/">For IT</a>
@@ -479,6 +529,81 @@ and fix it until it prints OK, then tell me what to type in Euclid to see it.`;
   }, { threshold: 0.4 });
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
     for (const v of document.querySelectorAll('video.clip')) clipObserver.observe(v);
+</script>
+<script>
+  // herdr panel, drawn live: agents change state and re-sort, the one waiting longest on top.
+  (function () {
+    const list = document.getElementById('hpList'), badge = document.getElementById('hpBadge');
+    if (!list) return;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const A = {
+      codex:  { name: 'codex',  path: '~/code/web' },
+      pi:     { name: 'pi',     path: '~/code/euclid' },
+      api:    { name: 'claude', path: '~/code/api' },
+      infra:  { name: 'claude', path: '~/code/infra' },
+      shell:  { name: 'shell',  path: '~' },
+    };
+    // Each frame: [id, state, detail, waited minutes]. Sorted: needs you (longest wait first), working, done, idle.
+    const frames = [
+      { codex: ['needs', 'Edit app.ts?', 12], pi: ['done'], api: ['working'], infra: ['working'], shell: ['idle'] },
+      { codex: ['needs', 'Edit app.ts?', 13], pi: ['done'], api: ['needs', 'Run the tests?', 0], infra: ['working'], shell: ['idle'] },
+      { codex: ['working', 'answered'], pi: ['done'], api: ['needs', 'Run the tests?', 1], infra: ['working'], shell: ['idle'] },
+      { codex: ['working'], pi: ['done'], api: ['needs', 'Run the tests?', 2], infra: ['done'], shell: ['idle'] },
+    ];
+    const rank = { needs: 0, working: 1, done: 2, idle: 3 };
+    const label = { needs: 'needs you', working: 'working', done: 'done', idle: 'idle' };
+    const rows = {};
+    for (const id in A) {
+      const r = document.createElement('div');
+      r.className = 'hp-row';
+      r.innerHTML = '<i class="hp-dot"></i><b></b><span class="hp-d"></span><span class="hp-src">Herdr</span>';
+      r.querySelector('b').textContent = A[id].name;
+      rows[id] = r; list.append(r);
+    }
+    function show(f) {
+      const first = {};
+      for (const id in rows) first[id] = rows[id].getBoundingClientRect().top;
+      const order = Object.keys(f).sort((a, b) => rank[f[a][0]] - rank[f[b][0]] || (f[b][2] || 0) - (f[a][2] || 0));
+      let needs = 0, working = 0;
+      order.forEach((id, i) => {
+        const [st, detail, mins] = f[id], r = rows[id];
+        if (st === 'needs') needs++; if (st === 'working') working++;
+        r.dataset.state = st;
+        r.classList.toggle('sel', i === 0);
+        const d = st === 'needs' ? `needs you (${mins ? mins + ' min' : 'just now'}) · ${detail}` : label[st];
+        r.querySelector('.hp-d').textContent = d + ' · ' + A[id].path;
+        list.append(r);
+      });
+      badge.textContent = `${needs} needs you · ${working} working`;
+      badge.classList.toggle('hot', needs > 1);
+      if (reduce) return;
+      for (const id in rows) {
+        const dy = first[id] - rows[id].getBoundingClientRect().top;
+        if (!dy) continue;
+        rows[id].animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+    }
+    let i = 0, timer = null;
+    show(frames[0]);
+    if (reduce) return;
+    const tick = () => { i = (i + 1) % frames.length; show(frames[i]); };
+    new IntersectionObserver((es) => {
+      if (es[0].isIntersecting && !timer) timer = setInterval(tick, 2200);
+      else if (!es[0].isIntersecting && timer) { clearInterval(timer); timer = null; }
+    }, { threshold: 0.3 }).observe(list);
+  })();
+</script>
+<script>
+  // Sections fade up once as they scroll in.
+  (function () {
+    const els = document.querySelectorAll('.reveal');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('js-reveal');
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach((el) => io.observe(el));
+  })();
 </script>
 <!-- Cloudflare Web Analytics: cookie-free page views -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "153c6065866e4bef9595b3c0df2fc248"}'></script>
