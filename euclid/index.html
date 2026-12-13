@@ -20,7 +20,8 @@
   <div class="links">
     <a href="#features">Features</a>
     <a href="#agents">Agents</a>
-    <a href="#security">Security</a>
+    <a href="#security">For work</a>
+    <a href="#ai-setup">AI setup</a>
     <a href="docs/">Docs</a>
     <a href="plugins/">Plugins</a>
     <a href="#pricing">Pricing</a>
@@ -32,13 +33,19 @@
 </div></nav>
 
 <header class="c-hero"><div class="wrap">
-  <p class="label"><i>●</i> Euclid for macOS · the shortest path from thought to command</p>
+  <p class="label"><i>●</i> The launcher IT can approve · set up by your AI</p>
   <h1>The Mac launcher that isn't bloated.</h1>
   <p class="lead">Apps, files, clipboard, browser history, projects and your coding agents, one <kbd>⌥Space</kbd> away.
     Native Swift, about 60&nbsp;MB, set up in one plain-text folder you keep in git. Free for personal use, forever.</p>
   <div class="cta">
     <a class="btn primary" data-dmg href="https://github.com/stellalie/euclid-bar-releases/releases/latest">Download for macOS</a>
     <a class="btn" href="#pricing">Buy for work · US$59 once</a>
+  </div>
+  <div class="hero-cards">
+    <a class="hcard" href="#security"><span class="tagc">for your work mac</span><b>The launcher IT can approve.</b>
+      <span>Local only, no account, sends nothing unless you opt in. Signed and notarized, with settings IT can read. <u>See what IT checks →</u></span></a>
+    <a class="hcard" href="#ai-setup"><span class="tagc">set up by your ai</span><b>Tell your AI. It sets Euclid up.</b>
+      <span>Claude, ChatGPT or Codex reads our docs, asks what you use, and writes your config and plugins. <u>Copy the prompt →</u></span></a>
   </div>
   <ul class="promises">
     <li>No account</li><li>No subscription</li><li>No Electron</li><li>Runs your Raycast scripts</li><li>IT-friendly</li>
@@ -77,8 +84,46 @@ brew install --cask stellalie/euclid/euclid</pre>
   </div>
 </div></section>
 
+<section id="security"><div class="wrap">
+  <div>
+    <p class="label">02 · For your work Mac</p>
+    <h2>The launcher IT can approve.</h2>
+    <p class="sub">Many companies only allow apps their IT team has reviewed, and launchers with accounts, cloud sync, built-in AI or an extension store are hard to approve. Euclid is built to be easy to review: it runs on your Mac and nothing leaves it unless you add a plugin that needs it.</p>
+    <div class="links">
+      <a href="it/"><b>One-page note for your IT team →</b></a>
+      <a href="docs/#network">Every network call, listed →</a>
+      <a href="privacy/">Privacy policy →</a>
+      <a href="mailto:hello@lgtm.ninja?subject=Euclid%20security%20question">Ask a security question →</a>
+    </div>
+  </div>
+  <div class="reasons">
+    <div class="rh"><span>What IT checks</span><span>What Euclid does</span></div>
+    <div><span>Company data leaving the Mac</span><span>Everything is indexed and stored on this Mac. No cloud, no sync, no Euclid servers holding your data.</span></div>
+    <div><span>Accounts to manage</span><span>None. Nothing to provision, nothing to offboard, no SSO to set up.</span></div>
+    <div><span>Network traffic</span><span>Signed updates from GitHub, plus any plugin the user adds. Every call is <a href="docs/#network">listed</a>.</span></div>
+    <div><span>AI tools seeing company data</span><span>Euclid has no AI of its own. Use the AI your company already approved, or none.</span></div>
+    <div><span>Unknown code</span><span>Signed with an Apple Developer ID and notarized by Apple. Native Swift: no Electron, no bundled runtime.</span></div>
+    <div><span>Extension stores</span><span>None. A plugin is a short script in <code>~/.config/euclid</code> that anyone can read before it runs.</span></div>
+    <div><span>Telemetry</span><span>Off. Crash reports and a daily usage ping only if the user ticks one box.</span></div>
+    <div><span>Secrets</span><span>Stored in the macOS Keychain, never in the config file.</span></div>
+  </div>
+</div></section>
+
+<section id="ai-setup"><div class="wrap">
+  <p class="label">03 · Set up by your AI</p>
+  <h2>Don't read the docs. Your AI will.</h2>
+  <p class="sub">Paste this into Claude, ChatGPT, Codex or any AI that can open a web page. It reads the docs, asks what you use every day, and writes your setup.</p>
+  <pre class="prompt big-prompt"><button class="copy" type="button">Copy</button>Read https://lgtm.ninja/euclid/docs/ and set up Euclid, my Mac launcher, for me. Ask me which apps, editor, terminal and work tools (GitHub, Jira, Slack…) I use, then write my ~/.config/euclid/config.toml and tell me which plugins to add.</pre>
+  <p class="fine">On a work Mac, use the AI tool your company allows. The docs are public and the setup is a text file you can read before you save it.</p>
+  <div class="cols" style="margin-top:28px">
+    <div><span class="tagc">any ai chat</span><h3>Change Settings with AI</h3><p>Type <code>settings</code> in the bar: Euclid gives you a prompt for any AI chat. It replies with a config to paste in Edit Config…, and Euclid reloads on save.</p></div>
+    <div><span class="tagc">claude code · codex</span><h3>Your agent edits it directly</h3><p>Connect Euclid over <a href="docs/#connect-agents">MCP</a> and ask "open Euclid with ⌥Space" or "add my open PRs". It reads your config, changes it and checks it.</p></div>
+    <div><span class="tagc">plugins</span><h3>Describe a plugin, get one</h3><p>Say what you want in plain words. Your agent reads the one-page plugin guide, writes the script and tests it. <a href="#agent">Try it below ↓</a></p></div>
+  </div>
+</div></section>
+
 <section id="agents"><div class="wrap">
-  <p class="label">02 · Your agents, in the bar</p>
+  <p class="label">04 · Your agents, in the bar</p>
   <h2>Stop alt-tabbing to check on Claude.</h2>
   <p class="sub">With the <code>herdr</code> plugin, every agent you run in <a href="https://herdr.dev">herdr</a> shows up live, the one waiting on you longest first.</p>
   <div class="two media">
@@ -96,7 +141,7 @@ brew install --cask stellalie/euclid/euclid</pre>
 </div></section>
 
 <section id="features"><div class="wrap">
-  <p class="label">03 · Everything it does</p>
+  <p class="label">05 · Everything it does</p>
   <h2>All of it, on one screen.</h2>
   <p class="sub">Every feature is in the free version. Plugins cost nothing until you add one. <a href="docs/">Full docs →</a></p>
   <div class="features">
@@ -142,49 +187,6 @@ brew install --cask stellalie/euclid/euclid</pre>
   </div>
 </div></section>
 
-<section id="security"><div class="wrap sec">
-  <div>
-    <p class="label">04 · Security</p>
-    <h2>Ready for your IT review.</h2>
-    <p class="sub">The questions a security team asks, answered up front. Nothing leaves your Mac unless you add a plugin that needs it.</p>
-    <div class="links">
-      <a href="docs/#network">Every network call, listed →</a>
-      <a href="privacy/">Privacy policy →</a>
-      <a href="mailto:hello@lgtm.ninja?subject=Euclid%20security%20question">Ask a security question →</a>
-    </div>
-  </div>
-  <div class="checks">
-    <div><span class="ok">✓</span><span>code signing</span><span class="v">Developer ID, notarized</span></div>
-    <div><span class="ok">✓</span><span>accounts</span><span class="v">none</span></div>
-    <div><span class="ok">✓</span><span>data location</span><span class="v">this Mac only</span></div>
-    <div><span class="ok">✓</span><span>network</span><span class="v">updates + your plugins, documented</span></div>
-    <div><span class="ok">✓</span><span>licence check</span><span class="v">offline</span></div>
-    <div><span class="ok">✓</span><span>diagnostics</span><span class="v">off unless you opt in</span></div>
-    <div><span class="ok">✓</span><span>secrets</span><span class="v">macOS Keychain</span></div>
-  </div>
-</div></section>
-
-<section id="folder"><div class="wrap">
-    <p class="label">05 · Your setup</p>
-    <h2>Your whole setup is one folder. Put it in git.</h2>
-    <p class="sub">Everything you configure lives in <code>~/.config/euclid</code>. Commit it with your dotfiles, and a new Mac is one <code>git clone</code> away.</p>
-    <div class="two">
-      <pre><span class="c">~/.config/euclid/</span>
-├── config.toml  <span class="c"># actions, snippets, hotkeys</span>
-├── bin/         <span class="c"># your scripts</span>
-└── plugins/     <span class="c"># one folder each</span>
-
-<span class="k">$</span> cd ~/.config/euclid
-<span class="k">$</span> git init &amp;&amp; git add .
-<span class="k">$</span> git commit -m "my euclid"</pre>
-      <ul class="plain">
-        <li><b>Review it like code.</b> Every change is a diff you can read, revert or share in a PR.</li>
-        <li><b>No secrets in the repo.</b> Tokens stay in the Keychain; plugins and integrations read them with a command.</li>
-        <li><b>No machine junk either.</b> Clipboard, history, indexes and the licence live in <code>~/Library/Application Support/Euclid</code>.</li>
-        <li><b>Share with your team.</b> <code>include</code> a team file and point <code>[plugins] paths</code> at a team repo; your own settings still win.</li>
-      </ul>
-    </div>
-</div></section>
 
 <section id="agent"><div class="wrap">
     <p class="label">06 · Build with your agent</p>
@@ -210,8 +212,31 @@ brew install --cask stellalie/euclid/euclid</pre>
     <p class="fine"><a href="plugins/#vibe">More prompts and how it works →</a></p>
 </div></section>
 
+<section id="folder"><div class="wrap">
+    <p class="label">07 · Your setup</p>
+    <h2>Your whole setup is one folder. Put it in git.</h2>
+    <p class="sub">Everything you configure lives in <code>~/.config/euclid</code>. Commit it with your dotfiles, and a new Mac is one <code>git clone</code> away.</p>
+    <div class="two">
+      <pre><span class="c">~/.config/euclid/</span>
+├── config.toml  <span class="c"># actions, snippets, hotkeys</span>
+├── bin/         <span class="c"># your scripts</span>
+└── plugins/     <span class="c"># one folder each</span>
+
+<span class="k">$</span> cd ~/.config/euclid
+<span class="k">$</span> git init &amp;&amp; git add .
+<span class="k">$</span> git commit -m "my euclid"</pre>
+      <ul class="plain">
+        <li><b>Review it like code.</b> Every change is a diff you can read, revert or share in a PR.</li>
+        <li><b>No secrets in the repo.</b> Tokens stay in the Keychain; plugins and integrations read them with a command.</li>
+        <li><b>No machine junk either.</b> Clipboard, history, indexes and the licence live in <code>~/Library/Application Support/Euclid</code>.</li>
+        <li><b>Share with your team.</b> <code>include</code> a team file and point <code>[plugins] paths</code> at a team repo; your own settings still win.</li>
+      </ul>
+    </div>
+</div></section>
+
+
 <section id="plugins"><div class="wrap">
-    <p class="label">07 · Plugins</p>
+    <p class="label">08 · Plugins</p>
     <h2>Plugins are just scripts</h2>
     <p class="sub">A folder with a <code>plugin.toml</code> and a script in any language that prints one JSON object per line.
       No SDK, no build step, no store. Save it and it's in the bar.</p>
@@ -242,7 +267,7 @@ click = 'ghostty-run tab npx -y ccusage@latest daily'</pre>
 </div></section>
 
 <section id="recipes"><div class="wrap">
-    <p class="label">08 · Actions</p>
+    <p class="label">09 · Actions</p>
     <h2>Actions: one line each</h2>
     <p class="sub">Your query arrives as <code>$1</code>, passed as an argument, never pasted into the command.</p>
     <pre><span class="k">[[action]]</span>                                   <span class="c"># ⌘1 and ⌘↵</span>
@@ -269,7 +294,7 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
 </div></section>
 
 <section id="compare"><div class="wrap">
-  <p class="label">09 · Compared</p>
+  <p class="label">10 · Compared</p>
   <h2>Less platform. More launcher.</h2>
   <p class="sub">Raycast is a big platform. If you want a fast bar that does what you tell it, Euclid is lighter, simpler and cheaper.</p>
   <div class="compare">
@@ -284,7 +309,7 @@ run  = 'printf %s "$1" | jq . | pbcopy'</pre>
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <p class="label">10 · Pricing</p>
+  <p class="label">11 · Pricing</p>
   <h2>Free for you. Pay once at work.</h2>
   <p class="sub">Every feature in both plans. No subscription, ever.</p>
   <div class="plans">
