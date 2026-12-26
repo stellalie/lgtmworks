@@ -41,7 +41,7 @@
     <p>Euclid works with the network unplugged. These are all the connections it makes:</p>
     <ul>
       <li><b>Updates</b>, every 6 hours: <code>github.com/stellalie/euclid-bar-releases</code> (signed Sparkle feed). New versions install themselves when the panel closes. <code>[updates] auto_install = false</code> keeps the check but stops installing; <code>[updates] check = false</code> turns both off.</li>
-      <li><b>Crash reports</b>, only if the user ticks one box on first launch (unticked by default): <code>reports.lgtm.ninja</code>. App and macOS version, the crashed code's stack and the error message; never searches, clipboard, files or config. A copy of each is kept in <code>~/Library/Logs/Euclid/Reports</code>.</li>
+      <li><b>Crash reports</b>, only if the user ticks one box on first launch (unticked by default): <code>reports.lgtm.ninja</code>. App and macOS version, the crashed code's stack and the error message; never searches, clipboard, files or config. Reports are filed on a public GitHub issue tracker. A copy of each is kept in <code>~/Library/Logs/Euclid/Reports</code>.</li>
       <li><b>Usage ping</b>, same box: <code>reports.lgtm.ninja</code>, once a day, a random install ID plus app and macOS version. We don't store IP addresses.</li>
       <li><b>Plugins and actions the user adds</b> (for example a Jira plugin) connect only to the services they name, from the Mac, with the user's own credentials.</li>
       <li>No analytics, no advertising, no built-in AI service. The licence is checked offline.</li>
